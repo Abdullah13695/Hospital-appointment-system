@@ -1,0 +1,50 @@
+# Hospital Appointment Management System
+
+A student-friendly DSA project with a browser GUI and a C++ backend.
+
+## Requirements
+- Windows 10/11
+- Visual Studio 2022 with **Desktop development with C++**
+- A modern browser (Chrome, Edge, Firefox)
+
+## Project structure
+- `main.cpp` - C++ backend and DSA implementations
+- `frontend/index.html` - application pages
+- `frontend/style.css` - GUI design
+- `frontend/app.js` - browser actions and API requests
+
+## Build and run in Visual Studio
+1. Extract the ZIP file.
+2. Open Visual Studio.
+3. Select **Create a new project**.
+4. Choose **Empty Project (C++)**.
+5. Name it `HospitalAppointmentSystem`.
+6. In Solution Explorer, right-click **Source Files** > **Add** > **Existing Item**.
+7. Select the supplied `main.cpp`.
+8. In Visual Studio, open **Project > Properties**.
+9. Select **Linker > System > SubSystem** and choose **Console (/SUBSYSTEM:CONSOLE)**.
+10. Select **Build > Build Solution**.
+11. Run with **Ctrl + F5**.
+12. Keep the console window open. It starts the local server on `127.0.0.1:8080`.
+13. Open `frontend/index.html` in a browser.
+
+If the browser blocks requests when opening the file directly, use the built-in server page instead: in `main.cpp`, the server serves `/`, so open `http://127.0.0.1:8080/` in the browser.
+
+## Important
+- Do not close the black console window while using the application.
+- Data is stored in memory. Closing the C++ program resets the sample data and records.
+- The starter project is for learning and demonstration, not for storing real patient information.
+- Default sample doctors are added automatically. Add a patient before booking an appointment.
+- Doctor IDs and patient IDs are generated automatically; use the IDs shown in the tables.
+- The project uses Winsock, which is available on Windows. The source links `ws2_32.lib` with a Visual Studio pragma.
+
+## DSA mapping
+1. Singly Linked List: patient records.
+2. Doubly Linked List: appointment records (previous and next pointers).
+3. Queue: waiting appointment IDs (front and rear).
+4. Stack: cancelled appointment history (top pointer).
+5. Binary Search Tree: doctor records, inserted and searched by doctor ID.
+6. Bubble Sort: doctors sorted by consultation fee.
+7. Selection Sort: appointment list ordered by appointment ID.
+8. Linear Search: patient lookup by ID.
+9. Binary Search: doctor lookup by ID in the sorted doctor list.
